@@ -14,9 +14,12 @@ A comprehensive Python project that analyzes and evaluates password strength bas
 - **Color-Coded Output**: Visual feedback for easy interpretation
 - ## 📸 Output Screenshot
 
+## 📸 Output Screenshot
+
 <p align="center">
-  <img src="assets/password-analysis-report.png" width="700"/>
+  <img src="Password_Analysis_Report.png" width="700"/>
 </p>
+  
 
 ## Project Structure
 
