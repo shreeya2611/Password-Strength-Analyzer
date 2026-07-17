@@ -12,7 +12,7 @@ A comprehensive Python project that analyzes and evaluates password strength bas
 - **Pattern Detection**: Identifies sequential and repeated character patterns
 - **Score-Based Evaluation**: 0-100 scoring system with strength levels
 - **Color-Coded Output**: Visual feedback for easy interpretation
-- ## 📸 Output Screenshot
+
 
 ## 📸 Output Screenshot
 
